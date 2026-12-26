@@ -1,4 +1,4 @@
-# تِبر للمجوهرات  ·  Tibr
+# تبر أوراس للمجوهرات  ·  Tibr Auras
 
 [دليل تخصيص ثيم تِبر لمتاجر سلة (PDF)](Tibr-Guide.pdf)
 
@@ -10,7 +10,7 @@
 - فعّل ما يناسب متجرك من أدلة المقاسات والعدسة والمقارنة واقتراحات الهدايا. المقاسات تقديرية، ومسودة الإهداء للنسخ ولا تُرسل تلقائيًا مع الطلب.
 - راجع المعاينة على الجوال والحاسوب ثم احفظ تغييراتك.
 
-## Tibr for Salla
+## Tibr Auras for Salla
 Set your brand name or logo, colors and typography in the theme editor. Link each collection cover to its destination and optionally add a mobile image and a featured piece. Pick up to 12 items or let your newest products appear. Enable the sizing, comparison, magnification and gift tools you need. Measurements are estimates. The gift draft is for copying and is not sent with the order.
 
 [Arabic setup guide (PDF)](Tibr-Guide.pdf) · [Auras Innovation](https://auras.co)
