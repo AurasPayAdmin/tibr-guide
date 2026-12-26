@@ -1,0 +1,18 @@
+# تِبر للمجوهرات  ·  Tibr
+
+[دليل تخصيص ثيم تِبر لمتاجر سلة (PDF)](Tibr-Guide.pdf)
+
+## تجهيز الواجهة
+- افتح إعدادات الثيم في محرر المتجر، واكتب اسم الدار أو فعّل شعار المتجر.
+- اختر لون الواجهة والخط ثم أضف صورة الغلاف. يمكنك تحديد صورة مختلفة للجوال.
+- اربط كل غلاف بالمجموعة المناسبة، وأضف رابط القطعة الظاهرة في الصورة إن رغبت.
+- اختر حتى ١٢ قطعة مميزة من الكتالوج. يعرض الثيم أحدث المنتجات عندما تترك الاختيار فارغًا.
+- فعّل ما يناسب متجرك من أدلة المقاسات والعدسة والمقارنة واقتراحات الهدايا. المقاسات تقديرية، ومسودة الإهداء للنسخ ولا تُرسل تلقائيًا مع الطلب.
+- راجع المعاينة على الجوال والحاسوب ثم احفظ تغييراتك.
+
+## Tibr for Salla
+Set your brand name or logo, colors and typography in the theme editor. Link each collection cover to its destination and optionally add a mobile image and a featured piece. Pick up to 12 items or let your newest products appear. Enable the sizing, comparison, magnification and gift tools you need. Measurements are estimates. The gift draft is for copying and is not sent with the order.
+
+[Arabic setup guide (PDF)](Tibr-Guide.pdf) · [Auras Innovation](https://auras.co)
+
+صور المنتجات مخصصة للعرض التجريبي. جميع الحقوق محفوظة.
